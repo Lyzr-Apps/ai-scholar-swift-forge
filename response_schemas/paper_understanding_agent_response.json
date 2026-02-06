@@ -1,0 +1,58 @@
+{
+  "agent_name": "Paper Understanding Agent",
+  "agent_id": "6985b0ba2a763ad393eee408",
+  "agent_purpose": "paper_understanding",
+  "description": "Analyzes paper structure, identifies key claims, methodology patterns, and contribution types for comprehensive understanding",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "paper_structure": "string",
+      "key_claims": [
+        "string"
+      ],
+      "methodology_pattern": "string",
+      "contribution_type": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "paper_structure": "The paper is organized into sections including introduction, literature review, methodology, results, discussion, and conclusion. The introduction presents the research problem, the literature review situates the study within existing research, the methodology outlines the research design, the results present findings, the discussion interprets these findings, and the conclusion summarizes the contributions.",
+      "key_claims": [
+        "The study demonstrates a significant correlation between X and Y.",
+        "The proposed method outperforms existing techniques in terms of accuracy and efficiency.",
+        "The research provides novel insights into the application of theory Z."
+      ],
+      "methodology_pattern": "The paper employs an experimental research approach, involving data collection through surveys and statistical analysis to test hypotheses.",
+      "contribution_type": "empirical"
+    },
+    "metadata": {
+      "agent_name": "Paper Understanding Agent",
+      "timestamp": "2023-10-21T14:32:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T09:13:39.404302",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "paper_structure": "The paper is organized into sections including introduction, literature review, methodology, results, discussion, and conclusion. The introduction presents the research problem, the literature review situates the study within existing research, the methodology outlines the research design, the results present findings, the discussion interprets these findings, and the conclusion summarizes the contributions.",
+      "key_claims": [
+        "The study demonstrates a significant correlation between X and Y.",
+        "The proposed method outperforms existing techniques in terms of accuracy and efficiency.",
+        "The research provides novel insights into the application of theory Z."
+      ],
+      "methodology_pattern": "The paper employs an experimental research approach, involving data collection through surveys and statistical analysis to test hypotheses.",
+      "contribution_type": "empirical"
+    },
+    "metadata": {
+      "agent_name": "Paper Understanding Agent",
+      "timestamp": "2023-10-21T14:32:00Z"
+    }
+  }
+}

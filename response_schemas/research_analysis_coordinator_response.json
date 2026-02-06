@@ -1,0 +1,47 @@
+{
+  "agent_name": "Research Analysis Coordinator",
+  "agent_id": "6985b130a791e6e318b8e00e",
+  "agent_purpose": "research_analysis_coordinator",
+  "description": "Orchestrates complete paper analysis workflow and aggregates outputs from all specialized sub-agents into comprehensive analysis",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Research Analysis Coordinator",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": "2026-02-06T09:18:15.179388",
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Hello! If you have a research paper you'd like analyzed, please upload it here, and I will orchestrate the analysis workflow for you. This includes extraction, understanding, summarization, recommendations, and quality verification. If you have any questions about the process, feel free to ask!",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "raw_text": "The comprehensive analysis of the paper \"Attention Is All You Need\" focusing on the Transformer architecture and self-attention mechanism has been completed and verified. You can access the analysis here:\n\n[Comprehensive Analysis of 'Attention Is All You Need'](sandbox:/artifact/9ad5408f-8945-4f73-a960-1cb1306dac87)\n\nThis analysis includes:\n\n1. **Document Extraction**: Title, authors, abstract, detailed sections, and references.\n2. **Paper Understanding**: Paper structure, key claims, methodology pattern, and contribution type.\n3. **Summary**: Problem statement, key contributions, methodology, results, limitations, and implications.\n4. **Recommendations**: Related papers and their relevance.\n5. **Quality Verification**: Citation verification status, flagged uncertainties, and a coherence score.\n\nThe outputs were carefully vetted, and the analysis was successful despite some flagged uncertainties regarding specific section references and explanations of the self-attention mechanism. Please review the document for more details on the insights and recommendations."
+  },
+  "test_passed": false
+}

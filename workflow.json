@@ -1,0 +1,112 @@
+{
+  "workflow_name": "ResearchLens AI Research Paper Analysis",
+  "pattern": "Manager-Subagent",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Research Paper Upload",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "research_coordinator_manager",
+      "type": "Agent",
+      "label": "Research Analysis Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6985b130a791e6e318b8e00e",
+      "agent_name": "Research Analysis Coordinator"
+    },
+    {
+      "id": "document_ingestion_agent",
+      "type": "Agent",
+      "label": "Document Ingestion Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985b0a24e2223b52121c442",
+      "agent_name": "Document Ingestion Agent"
+    },
+    {
+      "id": "paper_understanding_agent",
+      "type": "Agent",
+      "label": "Paper Understanding Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985b0ba2a763ad393eee408",
+      "agent_name": "Paper Understanding Agent"
+    },
+    {
+      "id": "summarization_agent",
+      "type": "Agent",
+      "label": "Summarization Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985b0d27551cb7920ffea30",
+      "agent_name": "Summarization Agent"
+    },
+    {
+      "id": "recommendation_agent",
+      "type": "Agent",
+      "label": "Paper Recommendation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985b0f83b50e9c8d7d7ea50",
+      "agent_name": "Paper Recommendation Agent"
+    },
+    {
+      "id": "quality_control_agent",
+      "type": "Agent",
+      "label": "Quality Control Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985b114f513a931daeaadb4",
+      "agent_name": "Quality Control Agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "research_coordinator_manager"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "document_ingestion_agent"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "paper_understanding_agent"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "summarization_agent"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "recommendation_agent"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "quality_control_agent"
+    },
+    {
+      "source": "document_ingestion_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "paper_understanding_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "summarization_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "recommendation_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "quality_control_agent",
+      "target": "output_node"
+    }
+  ]
+}

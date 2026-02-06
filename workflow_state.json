@@ -1,0 +1,58 @@
+{
+  "workflow_name": "ResearchLens AI Research Paper Analysis",
+  "pattern": "Manager-Subagent",
+  "created_at": "2026-02-06T00:00:00Z",
+  "agents": {
+    "manager": {
+      "name": "Research Analysis Coordinator",
+      "agent_id": "6985b130a791e6e318b8e00e",
+      "role": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4o"
+    },
+    "sub_agents": [
+      {
+        "name": "Document Ingestion Agent",
+        "agent_id": "6985b0a24e2223b52121c442",
+        "role": "sub-agent",
+        "provider": "OpenAI",
+        "model": "gpt-4o",
+        "purpose": "document_ingestion"
+      },
+      {
+        "name": "Paper Understanding Agent",
+        "agent_id": "6985b0ba2a763ad393eee408",
+        "role": "sub-agent",
+        "provider": "OpenAI",
+        "model": "gpt-4o",
+        "purpose": "paper_understanding"
+      },
+      {
+        "name": "Summarization Agent",
+        "agent_id": "6985b0d27551cb7920ffea30",
+        "role": "sub-agent",
+        "provider": "Anthropic",
+        "model": "claude-sonnet-4-5",
+        "purpose": "summarization"
+      },
+      {
+        "name": "Paper Recommendation Agent",
+        "agent_id": "6985b0f83b50e9c8d7d7ea50",
+        "role": "sub-agent",
+        "provider": "OpenAI",
+        "model": "gpt-4o",
+        "purpose": "paper_recommendation"
+      },
+      {
+        "name": "Quality Control Agent",
+        "agent_id": "6985b114f513a931daeaadb4",
+        "role": "sub-agent",
+        "provider": "OpenAI",
+        "model": "gpt-4o",
+        "purpose": "quality_control"
+      }
+    ]
+  },
+  "total_agents": 6,
+  "status": "complete"
+}

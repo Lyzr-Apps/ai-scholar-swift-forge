@@ -1,0 +1,47 @@
+{
+  "agent_name": "Quality Control Agent",
+  "agent_id": "6985b114f513a931daeaadb4",
+  "agent_purpose": "quality_control",
+  "description": "Validates citation traceability, detects hallucinations, flags uncertainties, and ensures coherence of analysis outputs",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "citation_verification_status": "string",
+      "flagged_uncertainties": [
+        "any"
+      ],
+      "coherence_score": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "citation_verification_status": "verified",
+      "flagged_uncertainties": [],
+      "coherence_score": "high"
+    },
+    "metadata": {
+      "agent_name": "Quality Control Agent",
+      "timestamp": "2023-11-02T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T09:15:06.871897",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "citation_verification_status": "verified",
+      "flagged_uncertainties": [],
+      "coherence_score": "high"
+    },
+    "metadata": {
+      "agent_name": "Quality Control Agent",
+      "timestamp": "2023-11-02T12:00:00Z"
+    }
+  }
+}

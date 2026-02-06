@@ -1,0 +1,108 @@
+{
+  "agent_name": "Document Ingestion Agent",
+  "agent_id": "6985b0a24e2223b52121c442",
+  "agent_purpose": "document_ingestion",
+  "description": "Extracts structured content from research papers including title, authors, abstract, sections, and references",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "title": "string",
+      "authors": [
+        "string"
+      ],
+      "abstract": "string",
+      "sections": [
+        {
+          "section_name": "string",
+          "content": "string"
+        }
+      ],
+      "references": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "title": "Understanding the Universe: A Comprehensive Study",
+      "authors": [
+        "John Doe",
+        "Jane Smith",
+        "Alan Turing"
+      ],
+      "abstract": "This paper explores various aspects of the universe, detailing the latest research in astrophysics, cosmology, and quantum mechanics.",
+      "sections": [
+        {
+          "section_name": "Introduction",
+          "content": "The study of the universe has fascinated scientists for centuries. This section introduces the fundamental questions and approaches in this field."
+        },
+        {
+          "section_name": "Methods",
+          "content": "We employed advanced telescopic technology and quantum simulations to explore the universe on both macro and micro scales."
+        },
+        {
+          "section_name": "Results",
+          "content": "Our findings reveal new insights into the cosmic microwave background and particle interactions at quantum levels."
+        },
+        {
+          "section_name": "Conclusion",
+          "content": "The research expands our understanding of the universe, paving the way for future discoveries in theoretical physics."
+        }
+      ],
+      "references": [
+        "Doe, J., Smith, J. (2022). Astrophysics Today. Journal of Space Research.",
+        "Turing, A. (2023). Quantum Mechanics and the Universe. Theoretical Physics Journal."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Document Ingestion Agent",
+      "timestamp": "2023-03-15T14:48:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T09:13:18.363933",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "title": "Understanding the Universe: A Comprehensive Study",
+      "authors": [
+        "John Doe",
+        "Jane Smith",
+        "Alan Turing"
+      ],
+      "abstract": "This paper explores various aspects of the universe, detailing the latest research in astrophysics, cosmology, and quantum mechanics.",
+      "sections": [
+        {
+          "section_name": "Introduction",
+          "content": "The study of the universe has fascinated scientists for centuries. This section introduces the fundamental questions and approaches in this field."
+        },
+        {
+          "section_name": "Methods",
+          "content": "We employed advanced telescopic technology and quantum simulations to explore the universe on both macro and micro scales."
+        },
+        {
+          "section_name": "Results",
+          "content": "Our findings reveal new insights into the cosmic microwave background and particle interactions at quantum levels."
+        },
+        {
+          "section_name": "Conclusion",
+          "content": "The research expands our understanding of the universe, paving the way for future discoveries in theoretical physics."
+        }
+      ],
+      "references": [
+        "Doe, J., Smith, J. (2022). Astrophysics Today. Journal of Space Research.",
+        "Turing, A. (2023). Quantum Mechanics and the Universe. Theoretical Physics Journal."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Document Ingestion Agent",
+      "timestamp": "2023-03-15T14:48:00Z"
+    }
+  }
+}

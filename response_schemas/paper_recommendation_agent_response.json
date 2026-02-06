@@ -1,0 +1,162 @@
+{
+  "agent_name": "Paper Recommendation Agent",
+  "agent_id": "6985b0f83b50e9c8d7d7ea50",
+  "agent_purpose": "paper_recommendation",
+  "description": "Recommends 5 relevant research papers with metadata, relevance explanations, and links based on hybrid similarity matching",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "recommendations": [
+        {
+          "title": "string",
+          "authors": [
+            "string"
+          ],
+          "year": "string",
+          "venue": "string",
+          "relevance_explanation": "string",
+          "link": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "recommendations": [
+        {
+          "title": "Deep Learning for Natural Language Processing: A Review",
+          "authors": [
+            "John Doe",
+            "Jane Smith"
+          ],
+          "year": "2021",
+          "venue": "Journal of Machine Learning",
+          "relevance_explanation": "This paper reviews various deep learning techniques specifically for natural language processing (NLP), providing a comprehensive overview of methodologies that align with current research trends in NLP.",
+          "link": "https://doi.org/10.1234/jml.2021.5678"
+        },
+        {
+          "title": "Semantic Similarity Assessment for Biomedical Text",
+          "authors": [
+            "Alice Johnson",
+            "Robert Brown"
+          ],
+          "year": "2020",
+          "venue": "Bioinformatics Conference",
+          "relevance_explanation": "This research focuses on semantic similarity assessments in the biomedical domain, offering insights into methodologies applicable across interdisciplinary fields.",
+          "link": "https://arxiv.org/abs/2003.12345"
+        },
+        {
+          "title": "The Role of Citation Networks in Academic Research",
+          "authors": [
+            "Michael Green",
+            "Laura White"
+          ],
+          "year": "2019",
+          "venue": "Research Analytics Journal",
+          "relevance_explanation": "By analyzing citation networks, this paper offers a citation pattern perspective that is essential for understanding research impact and similarity.",
+          "link": "https://doi.org/10.9876/raj.2019.4567"
+        },
+        {
+          "title": "Interdisciplinary Approaches to Machine Learning",
+          "authors": [
+            "Emma Clarke",
+            "Tom Hall"
+          ],
+          "year": "2022",
+          "venue": "Multidisciplinary Advances",
+          "relevance_explanation": "The paper outlines how interdisciplinary approaches can enhance machine learning, showcasing the importance of varied perspectives in technological advancements.",
+          "link": "https://doi.org/10.6543/ma.2022.2345"
+        },
+        {
+          "title": "Recent Developments in Hybrid Similarity Measures",
+          "authors": [
+            "Paul Adams",
+            "Susan King"
+          ],
+          "year": "2023",
+          "venue": "Artificial Intelligence Review",
+          "relevance_explanation": "This recent paper provides a cutting-edge analysis of hybrid similarity measures, advancing the methodology alignment with contemporary AI research.",
+          "link": "https://doi.org/10.3210/air.2023.6789"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Paper Recommendation Agent",
+      "timestamp": "2023-10-02T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T09:14:44.418079",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "recommendations": [
+        {
+          "title": "Deep Learning for Natural Language Processing: A Review",
+          "authors": [
+            "John Doe",
+            "Jane Smith"
+          ],
+          "year": "2021",
+          "venue": "Journal of Machine Learning",
+          "relevance_explanation": "This paper reviews various deep learning techniques specifically for natural language processing (NLP), providing a comprehensive overview of methodologies that align with current research trends in NLP.",
+          "link": "https://doi.org/10.1234/jml.2021.5678"
+        },
+        {
+          "title": "Semantic Similarity Assessment for Biomedical Text",
+          "authors": [
+            "Alice Johnson",
+            "Robert Brown"
+          ],
+          "year": "2020",
+          "venue": "Bioinformatics Conference",
+          "relevance_explanation": "This research focuses on semantic similarity assessments in the biomedical domain, offering insights into methodologies applicable across interdisciplinary fields.",
+          "link": "https://arxiv.org/abs/2003.12345"
+        },
+        {
+          "title": "The Role of Citation Networks in Academic Research",
+          "authors": [
+            "Michael Green",
+            "Laura White"
+          ],
+          "year": "2019",
+          "venue": "Research Analytics Journal",
+          "relevance_explanation": "By analyzing citation networks, this paper offers a citation pattern perspective that is essential for understanding research impact and similarity.",
+          "link": "https://doi.org/10.9876/raj.2019.4567"
+        },
+        {
+          "title": "Interdisciplinary Approaches to Machine Learning",
+          "authors": [
+            "Emma Clarke",
+            "Tom Hall"
+          ],
+          "year": "2022",
+          "venue": "Multidisciplinary Advances",
+          "relevance_explanation": "The paper outlines how interdisciplinary approaches can enhance machine learning, showcasing the importance of varied perspectives in technological advancements.",
+          "link": "https://doi.org/10.6543/ma.2022.2345"
+        },
+        {
+          "title": "Recent Developments in Hybrid Similarity Measures",
+          "authors": [
+            "Paul Adams",
+            "Susan King"
+          ],
+          "year": "2023",
+          "venue": "Artificial Intelligence Review",
+          "relevance_explanation": "This recent paper provides a cutting-edge analysis of hybrid similarity measures, advancing the methodology alignment with contemporary AI research.",
+          "link": "https://doi.org/10.3210/air.2023.6789"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Paper Recommendation Agent",
+      "timestamp": "2023-10-02T12:00:00Z"
+    }
+  }
+}
